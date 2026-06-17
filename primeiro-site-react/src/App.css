@@ -8,7 +8,7 @@
   gap: 24px;
   border: 1px solid rgba(97, 218, 251, 0.24);
   border-radius: 26px;
-  background: rgba(15, 23, 42, 0.86);
+  background: rgba(142, 33, 220, 0.86);
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
   }
  
@@ -22,7 +22,7 @@
   .logo-orbita {
   padding: 8px 10px;
   border-radius: 999px;
-  background: #61dafb;
+  background: #9eeaff;
   color: #07111f;
   font-size: 0.78rem;
   font-weight: 800;
@@ -52,7 +52,7 @@
     .menu-link:hover,
 .menu-link.ativo {
 color: #07111f;
-background: #61dafb;
+background: #9eeaff;
 }
 
 .conteudo-principal {
@@ -73,10 +73,10 @@ align-items: center;
 padding: 56px;
 border-radius: 34px;
 background:
-linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(16, 43, 63, 0.96)),
-radial-gradient(circle at 20% 20%, rgba(97, 218, 251, 0.26), transparent 28rem);
-border: 1px solid rgba(97, 218, 251, 0.28);
-box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
+linear-gradient(135deg, rgba(255, 95, 247, 0.98), rgba(181, 52, 241, 0.96)),
+radial-gradient(circle at 20% 20%, rgba(91, 7, 92, 0.26), transparent 28rem);
+border: 1px solid rgba(80, 34, 34, 0.28);
+box-shadow: 0 28px 90px rgba(136, 0, 255, 0.38);
 }
 .hero-conteudo {
   max-width: 740px;
@@ -88,7 +88,7 @@ box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
   padding: 8px 12px;
   border-radius: 999px;
   background: rgba(97, 218, 251, 0.12);
-  color: #61dafb;
+  color: #9eeaff;
   font-weight: 700;
   }
  
@@ -111,10 +111,10 @@ box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
     border-radius: 16px;
     padding: 14px 20px;
     color: #07111f;
-    background: #61dafb;
+    background: #ec83ec;
     font-weight: 800;
     cursor: pointer;
-    box-shadow: 0 12px 32px rgba(97, 218, 251, 0.24);
+    box-shadow: 0 12px 32px rgba(251, 97, 148, 0.24);
     }
    
     .painel-projeto {
@@ -138,7 +138,7 @@ box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
       margin-top: 32px;
       padding: 32px;
       border-radius: 30px;
-      background: rgba(15, 23, 42, 0.80);
+      background: rgba(128, 33, 206, 0.8);
       border: 1px solid rgba(97, 218, 251, 0.20);
       }
      
@@ -156,7 +156,7 @@ box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
         }
        
         .titulo-secao span {
-        color: #61dafb;
+        color: #ffffff;
         font-weight: 800;
         }
        
@@ -170,7 +170,7 @@ box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
         .card-foto {
         overflow: hidden;
         border-radius: 24px;
-        background: #0f172a;
+        background: #eb45f7;
         border: 1px solid rgba(97, 218, 251, 0.22);
         }
        .card-foto img {
