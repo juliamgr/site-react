@@ -4,17 +4,17 @@ import CardFoto from './cardfoto.jsx'
  // Cada objeto do array representa um card que aparecerá na tela.
  const fotos = [
     {
-   imagem: '/imagens/foto1.jpg',
+   imagem: '/imagens/foto1.jfif',
    titulo: 'Interface moderna',
    descricao: 'Layout inicial com destaque visual e navegação clara.',
    },
   {
-    imagem: '/imagens/foto2.jpg',
+    imagem: '/imagens/foto2.png',
     titulo: 'Componentes reutilizáveis',
     descricao: 'Peças pequenas que podem ser combinadas em páginas.',
    },
  {
- imagem: '/imagens/foto3.jpg',
+ imagem: '/imagens/foto3.jfif',
  titulo: 'Galeria responsiva',
  descricao: 'Cards organizados para apresentar imagens e informações.',
  },
@@ -24,7 +24,7 @@ import CardFoto from './cardfoto.jsx'
     <section className="galeria">
        <div className="titulo-secao">
          <span>Galeria</span>
-         <h2>Resultado visual da Home</h2>
+         <h2>delicia kkkk</h2>
  </div>
        <div className="grade-fotos">
          {fotos.map((foto) => (
